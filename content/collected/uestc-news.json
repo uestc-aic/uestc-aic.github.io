@@ -2,8 +2,68 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-02T23:35:37+08:00",
+  "fetched_at": "2026-12-04T04:09:31+08:00",
   "items": [
+    {
+      "id": "f6fe8153d599ec72",
+      "title": "学校与交通银行四川省分行签约战略合作协议",
+      "url": "https://news.uestc.edu.cn/info/1006/46161.htm",
+      "date": "2026-12-03",
+      "date_text": "2026-12-03",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1006/46161.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-04T04:09:31+08:00",
+      "locked": false
+    },
+    {
+      "id": "da3fded00daec80e",
+      "title": "电子科大三位教授当选2027年度IEEE Fellow",
+      "url": "https://news.uestc.edu.cn/info/1003/46130.htm",
+      "date": "2026-12-03",
+      "date_text": "2026-12-03",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/46130.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-04T04:09:31+08:00",
+      "locked": false
+    },
+    {
+      "id": "43ec56be73cfeb49",
+      "title": "第八届西非论坛在加纳举办 成电携手加纳高校共话中非数字治理与可持续发展",
+      "url": "https://news.uestc.edu.cn/info/1003/46124.htm",
+      "date": "2026-12-03",
+      "date_text": "2026-12-03",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/46124.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-04T04:09:31+08:00",
+      "locked": false
+    },
+    {
+      "id": "b213a7e911169741",
+      "title": "我校与格拉斯哥大学召开中外合作办学联合执行小组会议",
+      "url": "https://news.uestc.edu.cn/info/1003/46079.htm",
+      "date": "2026-12-03",
+      "date_text": "2026-12-03",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/46079.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-04T04:09:31+08:00",
+      "locked": false
+    },
     {
       "id": "91d4042d2e09b532",
       "title": "2026年“人工智能+农业”应用场景建设项目启动会召开",
@@ -389,66 +449,6 @@
       "source": {
         "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
         "url": "https://news.uestc.edu.cn/info/1005/45786.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-11-24T12:16:27+08:00",
-      "locked": false
-    },
-    {
-      "id": "361c9096901d9ed3",
-      "title": "自动化工程学院前沿与交叉中心在Nature Electronics上发表最新研究成果",
-      "url": "https://news.uestc.edu.cn/info/1005/45787.htm",
-      "date": "2026-11-24",
-      "date_text": "2026-11-24",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1005/45787.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-11-24T12:16:27+08:00",
-      "locked": false
-    },
-    {
-      "id": "0b43638cec010f0a",
-      "title": "校领导率团访问英国、西班牙",
-      "url": "https://news.uestc.edu.cn/info/1003/45771.htm",
-      "date": "2026-11-24",
-      "date_text": "2026-11-24",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/45771.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-11-24T12:16:27+08:00",
-      "locked": false
-    },
-    {
-      "id": "01ecfa13dc88809b",
-      "title": "信通学院“信仰之光”宣讲团为2026级新生开展理论宣讲",
-      "url": "https://news.uestc.edu.cn/info/1055/45814.htm",
-      "date": "2026-11-23",
-      "date_text": "2026-11-23",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1055/45814.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-11-25T11:01:38+08:00",
-      "locked": false
-    },
-    {
-      "id": "1c916017e06af962",
-      "title": "后勤保障部党委前往绵阳两弹城开展红色研学活动",
-      "url": "https://news.uestc.edu.cn/info/1047/45774.htm",
-      "date": "2026-11-23",
-      "date_text": "2026-11-23",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1047/45774.htm",
         "source_id": "uestc-news"
       },
       "collected_at": "2026-11-24T12:16:27+08:00",
