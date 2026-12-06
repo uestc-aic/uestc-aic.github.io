@@ -2,7 +2,7 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-05T09:46:11+08:00",
+  "fetched_at": "2026-12-06T08:57:03+08:00",
   "items": [
     {
       "id": "c90578ebbcd0db89",
@@ -32,6 +32,21 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-05T09:46:11+08:00",
+      "locked": false
+    },
+    {
+      "id": "d0c0c5bdd56a98b6",
+      "title": "跨学院多个党支部联合开展红色科普主题党日活动",
+      "url": "https://news.uestc.edu.cn/info/1047/46264.htm",
+      "date": "2026-12-03",
+      "date_text": "2026-12-03",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1047/46264.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-06T08:57:03+08:00",
       "locked": false
     },
     {
@@ -437,21 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-11-28T09:56:18+08:00",
-      "locked": false
-    },
-    {
-      "id": "28019642d756c9d7",
-      "title": "学校党委举行学习贯彻党的二十届五中全会精神专题书记论坛暨第二期“成电先锋”书记论坛",
-      "url": "https://news.uestc.edu.cn/info/1003/45867.htm",
-      "date": "2026-11-26",
-      "date_text": "2026-11-26",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/45867.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-11-27T10:09:06+08:00",
       "locked": false
     }
   ]
