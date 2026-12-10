@@ -2,8 +2,23 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-09T12:05:56+08:00",
+  "fetched_at": "2026-12-10T16:16:17+08:00",
   "items": [
+    {
+      "id": "fc731936840647aa",
+      "title": "曹萍胡俊会见宜宾市委书记方存好、市长杜海洋",
+      "url": "https://news.uestc.edu.cn/info/1006/46366.htm",
+      "date": "2026-12-10",
+      "date_text": "2026-12-10",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1006/46366.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-10T16:16:17+08:00",
+      "locked": false
+    },
     {
       "id": "3bb03658c622a87d",
       "title": "饶云江教授团队研究成果第三次入选全球光学突破性进展",
@@ -95,6 +110,36 @@
       "locked": false
     },
     {
+      "id": "7894d6915a0d4df5",
+      "title": "“尚银杏·智启新程”菁英交流活动在我校顺利举行",
+      "url": "https://news.uestc.edu.cn/info/1004/46409.htm",
+      "date": "2026-12-08",
+      "date_text": "2026-12-08",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1004/46409.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-10T16:16:17+08:00",
+      "locked": false
+    },
+    {
+      "id": "0495445ed6aa8547",
+      "title": "信通党委联合机电党委、集电党委开展党务骨干工作培训会",
+      "url": "https://news.uestc.edu.cn/info/1047/46414.htm",
+      "date": "2026-12-08",
+      "date_text": "2026-12-08",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1047/46414.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-10T16:16:17+08:00",
+      "locked": false
+    },
+    {
       "id": "cf15c45185325a55",
       "title": "中国电子学会优博论坛（2026）在成都成功举办",
       "url": "https://news.uestc.edu.cn/info/1003/46332.htm",
@@ -122,6 +167,36 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-08T14:25:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "27d442dd73e5ac6c",
+      "title": "自动化工程学院赴两弹城开展主题实践暨第78期分党校活动",
+      "url": "https://news.uestc.edu.cn/info/1060/46405.htm",
+      "date": "2026-12-07",
+      "date_text": "2026-12-07",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1060/46405.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-10T16:16:17+08:00",
+      "locked": false
+    },
+    {
+      "id": "13774a9cc8093690",
+      "title": "电子科大MBA学子在第20届iCAN大学生创新创业大赛全国总决赛中斩获佳绩",
+      "url": "https://news.uestc.edu.cn/info/1004/46382.htm",
+      "date": "2026-12-07",
+      "date_text": "2026-12-07",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1004/46382.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-10T16:16:17+08:00",
       "locked": false
     },
     {
@@ -377,81 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-08T14:25:48+08:00",
-      "locked": false
-    },
-    {
-      "id": "d0c0c5bdd56a98b6",
-      "title": "跨学院多个党支部联合开展红色科普主题党日活动",
-      "url": "https://news.uestc.edu.cn/info/1047/46264.htm",
-      "date": "2026-12-03",
-      "date_text": "2026-12-03",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1047/46264.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-06T08:57:03+08:00",
-      "locked": false
-    },
-    {
-      "id": "5cc139da93294ec4",
-      "title": "校领导参加英才学院支部联合主题党日活动",
-      "url": "https://news.uestc.edu.cn/info/1047/46195.htm",
-      "date": "2026-12-03",
-      "date_text": "2026-12-03",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1047/46195.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-05T09:46:11+08:00",
-      "locked": false
-    },
-    {
-      "id": "c08a62f87a3c9cf0",
-      "title": "生命学院举办第71期成电青年说：党员骨干讲经验，青春研途共成长",
-      "url": "https://news.uestc.edu.cn/info/1047/46189.htm",
-      "date": "2026-12-03",
-      "date_text": "2026-12-03",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1047/46189.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-05T09:46:11+08:00",
-      "locked": false
-    },
-    {
-      "id": "332c7534f066bc31",
-      "title": "电子科技大学“芯原杯”第十届教职工羽毛球团体赛顺利举行",
-      "url": "https://news.uestc.edu.cn/info/1053/46193.htm",
-      "date": "2026-12-03",
-      "date_text": "2026-12-03",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1053/46193.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-05T09:46:11+08:00",
-      "locked": false
-    },
-    {
-      "id": "6ab755b916cddde0",
-      "title": "一支部一品牌 一品牌一特色丨医学院党委以品牌建设激活基层党组织活力",
-      "url": "https://news.uestc.edu.cn/info/1047/46190.htm",
-      "date": "2026-12-03",
-      "date_text": "2026-12-03",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1047/46190.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-05T09:46:11+08:00",
       "locked": false
     }
   ]
