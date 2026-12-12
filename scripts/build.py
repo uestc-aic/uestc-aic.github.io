@@ -123,25 +123,32 @@ def write(path: Path, text: str):
 # ══════════════════════════════════════════════════════════════════
 
 def md_inline(text: str) -> str:
-    text = esc(text)
+    # 先保护行内代码，手册中的 Markdown 示例应原样显示。
+    code = []
+
+    def _code(m):
+        code.append(f"<code>{esc(m.group(1))}</code>")
+        return f"\x00{len(code) - 1}\x00"
+
+    text = esc(re.sub(r"`([^`]+?)`", _code, text.replace("\x00", "")))
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\*)\*([^*]+?)\*(?!\*)", r"<em>\1</em>", text)
-    text = re.sub(r"`([^`]+?)`", r"<code>\1</code>", text)
-
-    # 图片必须在链接之前处理，否则 ![alt](url) 会被链接规则吃成 !<a>
-    def _img(m):
-        url = safe_url(m.group(2))
-        if not url:
-            return m.group(1)
-        alt = re.sub(r"<[^>]*>", "", m.group(1))
-        return f'<img src="{url}" alt="{alt}" loading="lazy" decoding="async">'
-    text = re.sub(r"!\[([^\]]*?)\]\((https?://[^\s)]+)\)", _img, text)
 
     def _link(m):
-        url = safe_url(m.group(2))
-        return (f'<a href="{url}" target="_blank" rel="noopener noreferrer">{m.group(1)}</a>'
-                if url else m.group(1))
-    return re.sub(r"\[([^\]]+?)\]\((https?://[^\s)]+)\)", _link, text)
+        image, label, target = m.groups()
+        # 站内路径只接受相对目录和文件名，不放宽外链或图片的协议限制。
+        if not image and re.fullmatch(r"(?:\.{1,2}/)*[\w.-]+(?:/[\w.-]+)*/?(?:#[\w-]+)?", target):
+            return f'<a href="{target}">{label}</a>'
+        url = safe_url(htmllib.unescape(target))
+        if not url:
+            return label
+        if image:
+            alt = re.sub(r"<[^>]*>", "", label)
+            return f'<img src="{url}" alt="{alt}" loading="lazy" decoding="async">'
+        return f'<a href="{url}" target="_blank" rel="noopener noreferrer">{label}</a>'
+
+    text = re.sub(r"(!?)\[([^\]]*)\]\(([^\s)\x00]+)\)", _link, text)
+    return re.sub(r"\x00(\d+)\x00", lambda m: code[int(m.group(1))], text)
 
 
 def render_md(text: str) -> str:
@@ -218,23 +225,22 @@ def render_md(text: str) -> str:
             while i < len(lines) and lines[i].strip().startswith(">"):
                 buf.append(lines[i].strip().lstrip(">").strip())
                 i += 1
-            out.append(f'<blockquote>{" ".join(md_inline(b) for b in buf)}</blockquote>')
+            out.append(f'<blockquote>{md_inline(" ".join(buf))}</blockquote>')
             continue
 
-        if re.match(r"^\d+\.\s+", s):
+        if re.match(r"^(?:\d+\.|[-*+])\s+", s):
+            tag, marker = ("ol", r"^\d+\.\s+") if s[0].isdigit() else ("ul", r"^[-*+]\s+")
             items = []
-            while i < len(lines) and re.match(r"^\d+\.\s+", lines[i].strip()):
-                items.append(md_inline(re.sub(r"^\d+\.\s+", "", lines[i].strip())))
+            while i < len(lines) and re.match(marker, lines[i].strip()):
+                buf = [re.sub(marker, "", lines[i].strip())]
                 i += 1
-            out.append("<ol>" + "".join(f"<li>{x}</li>" for x in items) + "</ol>")
-            continue
-
-        if re.match(r"^[-*+]\s+", s):
-            items = []
-            while i < len(lines) and re.match(r"^[-*+]\s+", lines[i].strip()):
-                items.append(md_inline(re.sub(r"^[-*+]\s+", "", lines[i].strip())))
-                i += 1
-            out.append("<ul>" + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
+                # 同一个条目的缩进续行可能包含跨行的强调或链接。
+                while (i < len(lines) and lines[i][:1].isspace() and lines[i].strip()
+                       and not re.match(r"^(?:[-*+]|\d+\.)\s+|^```", lines[i].strip())):
+                    buf.append(lines[i].strip())
+                    i += 1
+                items.append(f"<li>{md_inline(' '.join(buf))}</li>")
+            out.append(f"<{tag}>{''.join(items)}</{tag}>")
             continue
 
         buf = []
@@ -244,7 +250,7 @@ def render_md(text: str) -> str:
             buf.append(lines[i].strip())
             i += 1
         if buf:
-            out.append(f'<p>{" ".join(md_inline(b) for b in buf)}</p>')
+            out.append(f'<p>{md_inline(" ".join(buf))}</p>')
     return "\n".join(out)
 
 
@@ -706,12 +712,34 @@ def partner_card(pt: dict) -> str:
   </article>"""
 
 
-def org_card(o: dict) -> str:
-    """组织架构卡（对齐既有 .organization-grid article）。"""
-    return f"""<article data-reveal>
-    <span class="department-symbol">{icon("layers")}</span>
-    <span class="department-size">{esc(o.get("size"))}</span>
-    <h3>{esc(o.get("name"))}</h3><p>{esc(o.get("duty"))}</p></article>"""
+def member_item(member: dict) -> str:
+    """姓名始终可见。头像仅作装饰，缺少时不请求图片。"""
+    image = ""
+    if avatar := member.get("avatar"):
+        position = esc(member.get("position", "center"))
+        image = (f'<img src="../assets/img/members/{esc(avatar)}" alt="" '
+                 f'width="56" height="56" loading="lazy" data-position="{position}">')
+    return f'<li>{image}<span>{esc(member["name"])}</span></li>'
+
+
+def org_card(o: dict, *, show_members: bool = False) -> str:
+    """首页显示部门概览，关于页附成员名单。"""
+    members = o.get("members", [])
+    size = f"{len(members)} 人" if members else esc(o.get("size"))
+    roster = ""
+    if show_members and members:
+        entries = "".join(member_item(member) for member in members)
+        roster = f'<ul class="member-list">{entries}</ul>'
+    reveal = "" if show_members else " data-reveal"
+    return f"""<article{reveal}>
+      <div class="department-heading">
+        {icon(o.get("icon", "layers"))}<h3>{esc(o.get("name"))}</h3>
+        <span>{size}</span>
+      </div>
+      <p>{esc(o.get("duty"))}</p>
+      {roster}
+    </article>"""
+
 
 
 def project_card(pr: dict, detail: bool = False) -> str:
@@ -1084,7 +1112,7 @@ def build_about(site, org, projects) -> str:
     </aside>
   </div></div></section>
 """ + section_open("Organization", "组织架构", "从内容、活动到知识沉淀", "organization") + f"""
-    <div class="organization-grid">{"".join(org_card(o) for o in org.get("items", []))}</div>
+    <div class="organization-grid member-grid">{"".join(org_card(o, show_members=True) for o in org.get("items", []))}</div>
 """ + section_close() + f"""
 <section class="join-section container"><div class="join-panel" data-reveal>
     <div><p class="section-label">加入我们</p><h2>找到你的位置。</h2>
@@ -1230,6 +1258,17 @@ def validate(site, events, partners, projects, org, resources, collected) -> lis
         for l in (ev.get("links") or []):
             if l.get("url") and not safe_url(l["url"]):
                 problems.append(f"events.json：{eid} 的链接不是 http(s) —— {l.get('url')}")
+
+    for department in org.get("items", []):
+        for member in department.get("members", []):
+            if not isinstance(member, dict) or not isinstance(member.get("name"), str) or not member["name"].strip():
+                problems.append(f"organization.json：{department.get('name')} 有成员缺少姓名")
+                continue
+            avatar = member.get("avatar")
+            if avatar and (not isinstance(avatar, str)
+                           or not re.fullmatch(r"[a-zA-Z0-9_-]+[.](webp|png|jpe?g)", avatar)
+                           or not (ASSETS / "img" / "members" / avatar).is_file()):
+                problems.append(f"organization.json：{member.get('name')} 的头像文件无效或不存在")
 
     for pt in partners.get("items", []):
         if not pt.get("id"):
