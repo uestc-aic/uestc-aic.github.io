@@ -1,26 +1,78 @@
 {
-  "updated": "2026-10-26",
+  "updated": "2026-12-12",
   "items": [
     {
       "symbol": "✳",
       "index": "CONTENT / 01",
-      "size": "计划 3 人",
       "name": "内容策划部",
-      "duty": "选题策划 · 技术交流 · 嘉宾联络"
+      "duty": "选题策划 · 技术交流 · 嘉宾联络",
+      "icon": "book",
+      "members": [
+        {
+          "name": "赵浩宇",
+          "avatar": "zhao-haoyu.webp",
+          "position": "right"
+        },
+        {
+          "name": "杨永兴",
+          "avatar": "yang-yongxing.webp",
+          "position": "left"
+        },
+        {
+          "name": "王汇斌",
+          "avatar": "wang-huibin.webp"
+        },
+        {
+          "name": "汪子阳",
+          "avatar": "wang-ziyang.webp"
+        },
+        {
+          "name": "杨辰宇"
+        }
+      ]
     },
     {
       "symbol": "↗",
       "index": "COMMUNITY / 02",
-      "size": "计划 3 人",
       "name": "活动运营部",
-      "duty": "活动组织 · 社群运营 · 对外联络"
+      "duty": "活动组织 · 社群运营 · 对外联络",
+      "icon": "users",
+      "members": [
+        {
+          "name": "纪钧宝",
+          "avatar": "ji-junbao.webp"
+        },
+        {
+          "name": "顾晨霖",
+          "avatar": "gu-chenlin.webp"
+        },
+        {
+          "name": "李嘉豪",
+          "avatar": "li-jiahao.webp"
+        },
+        {
+          "name": "刘骞宇",
+          "avatar": "liu-qianyu.webp"
+        }
+      ]
     },
     {
       "symbol": "▧",
       "index": "KNOWLEDGE / 03",
-      "size": "计划 3 人",
-      "name": "宣传与知识部",
-      "duty": "视觉宣传 · 资料整理 · 知识沉淀"
+      "name": "宣传部",
+      "duty": "视觉宣传 · 资料整理 · 知识沉淀",
+      "icon": "layers",
+      "members": [
+        {
+          "name": "付宸颖",
+          "avatar": "fu-chenying.webp"
+        },
+        {
+          "name": "钟奥丽",
+          "avatar": "zhong-aoli.webp",
+          "position": "left"
+        }
+      ]
     }
   ]
 }
