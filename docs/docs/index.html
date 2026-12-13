@@ -95,9 +95,7 @@ https://uestc-aic.github.io/         ← 约 1-3 分钟上线</code></pre>
 <p>有问题的条目会一条条列出来，一次改完。<strong>建议提交前跑一次。</strong></p>
 <hr>
 <h2>3. 写一篇活动详情长文</h2>
-<ol><li>在 <code>content/pages/</code> 新建 <code>&lt;活动id&gt;.md</code>，例如 <code>salon-01.md</code></li><li>用 Markdown 写，支持：<code>##</code> <code>###</code> 标题、段落、<code>-</code> 列表、<code>1.</code> 列表、</li></ol>
-<p><code><strong>加粗</strong></code>、<code>[文字](链接)</code>、<code>&gt;</code> 引用、<code>| 表格 |</code>、<code>---</code> 分隔线</p>
-<ol><li>在 <code>content/events.json</code> 里把该条活动的 <code>body</code> 设为 <code>&quot;salon-01.md&quot;</code></li></ol>
+<ol><li>在 <code>content/pages/</code> 新建 <code>&lt;活动id&gt;.md</code>，例如 <code>salon-01.md</code></li><li>用 Markdown 写，支持：<code>##</code> <code>###</code> 标题、段落、<code>-</code> 列表、<code>1.</code> 列表、 <code>**加粗**</code>、<code>[文字](链接)</code>、<code>&gt;</code> 引用、<code>| 表格 |</code>、<code>---</code> 分隔线</li><li>在 <code>content/events.json</code> 里把该条活动的 <code>body</code> 设为 <code>&quot;salon-01.md&quot;</code></li></ol>
 <blockquote>图片：放到 <code>assets/img/</code> 下，Markdown 里写 <code>![说明](../assets/img/xxx.png)</code>。</blockquote>
 <hr>
 <h2>4. 加一条资源库资料</h2>
@@ -128,10 +126,7 @@ https://uestc-aic.github.io/         ← 约 1-3 分钟上线</code></pre>
 <p>每天北京时间 03:10 定时运行，抓到的内容进入 <code>content/collected/</code>。 源站失效或网页校验失败时需要维护者处理；请定期查看 Actions 运行摘要。</p>
 <p>手动操作：进入 <strong>Actions → Update and deploy website → Run workflow</strong>。 可勾选采集、填写来源 ID；勾选「试运行」时不提交、不发布。 所有来源失败会停止；部分来源失败会保留原有资料，并在摘要中显示。</p>
 <p>已接入的源见 <code>sources/sources.json</code>。采不到的情况有两种：</p>
-<ul><li><strong>源失效</strong>：学校网站改版，选择器对不上了。表现为连续多天抓取数为 0。</li></ul>
-<p>修法见 <code>manuals/采集系统说明.md</code>。</p>
-<ul><li><strong>源本身抓不到</strong>：例如**集成电路科学与工程学院官网 <code>icse.uestc.edu.cn</code></li></ul>
-<p>装了 JS 挑战型 WAF，程序直连一律返回 HTTP 412**，自动化抓取不可行。 这类内容只能靠人工投稿 —— 见下一条。</p>
+<ul><li><strong>源失效</strong>：学校网站改版，选择器对不上了。表现为连续多天抓取数为 0。 修法见 <code>manuals/采集系统说明.md</code>。</li><li><strong>源本身抓不到</strong>：例如<strong>集成电路科学与工程学院官网 <code>icse.uestc.edu.cn</code> 装了 JS 挑战型 WAF，程序直连一律返回 HTTP 412</strong>，自动化抓取不可行。 这类内容只能靠人工投稿 —— 见下一条。</li></ul>
 <h3>5.2 人工投稿（覆盖学院内部信息）</h3>
 <p>学院内网通知、班级/课题组层面的消息，走人工：</p>
 <ol><li>投稿人按格式提交：</li></ol>
@@ -139,9 +134,7 @@ https://uestc-aic.github.io/         ← 约 1-3 分钟上线</code></pre>
    原始链接：
    内容简介：
    适合人群：</code></pre>
-<ol><li>维护者把它整理成 <code>content/events.json</code> 里的一条，<code>category</code> 填 <code>campus</code></li></ol>
-<p>或 <code>competition</code>，<code>locked</code> 填 <code>true</code>，<code>source</code> 填 <code>null</code>， <code>links</code> 里放原文链接。</p>
-<ol><li>提交，1–3 分钟上线。</li></ol>
+<ol><li>维护者把它整理成 <code>content/events.json</code> 里的一条，<code>category</code> 填 <code>campus</code> 或 <code>competition</code>，<code>locked</code> 填 <code>true</code>，<code>source</code> 填 <code>null</code>， <code>links</code> 里放原文链接。</li><li>提交，1–3 分钟上线。</li></ol>
 <blockquote><code>locked: true</code> 的意义：自动采集<strong>永远不会覆盖</strong>这条。人工修正过的信息 不会被下一次采集改回去。</blockquote>
 <h3>5.3 手动补一条采集不到的通知（快速法）</h3>
 <pre><code class="lang-json">{
