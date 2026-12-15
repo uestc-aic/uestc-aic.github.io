@@ -2,8 +2,23 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-14T16:34:51+08:00",
+  "fetched_at": "2026-12-15T22:39:21+08:00",
   "items": [
+    {
+      "id": "91fe76894cff8827",
+      "title": "电子科学家精神宣讲团开展“七秩传薪火 报国映初心”宣讲活动",
+      "url": "https://news.uestc.edu.cn/info/1055/46564.htm",
+      "date": "2026-12-14",
+      "date_text": "2026-12-14",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1055/46564.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-15T22:39:21+08:00",
+      "locked": false
+    },
     {
       "id": "1237356e340768f4",
       "title": "全国高校美育教指委在电子科大召开专题学习座谈会",
@@ -437,21 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-11T17:42:18+08:00",
-      "locked": false
-    },
-    {
-      "id": "7894d6915a0d4df5",
-      "title": "“尚银杏·智启新程”菁英交流活动在我校顺利举行",
-      "url": "https://news.uestc.edu.cn/info/1004/46409.htm",
-      "date": "2026-12-08",
-      "date_text": "2026-12-08",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1004/46409.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-10T16:16:17+08:00",
       "locked": false
     }
   ]
