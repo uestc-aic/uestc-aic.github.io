@@ -2,8 +2,53 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-16T16:55:30+08:00",
+  "fetched_at": "2026-12-18T06:46:28+08:00",
   "items": [
+    {
+      "id": "aebfc1e90e9ff45d",
+      "title": "全国高校美育课程建设标准研制推进会在电子科大召开",
+      "url": "https://news.uestc.edu.cn/info/1004/46636.htm",
+      "date": "2026-12-17",
+      "date_text": "2026-12-17",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1004/46636.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-18T06:46:28+08:00",
+      "locked": false
+    },
+    {
+      "id": "52af9a211fef0bcd",
+      "title": "我校承办的第六届四川省大学生未来飞行器挑战赛闭幕",
+      "url": "https://news.uestc.edu.cn/info/1004/46658.htm",
+      "date": "2026-12-17",
+      "date_text": "2026-12-17",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1004/46658.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-18T06:46:28+08:00",
+      "locked": false
+    },
+    {
+      "id": "0d11b314cd5fb595",
+      "title": "自动化学院硕士研究生邓枨严论文被人工智能顶会AAAI 2027录用",
+      "url": "https://news.uestc.edu.cn/info/1005/46630.htm",
+      "date": "2026-12-17",
+      "date_text": "2026-12-17",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1005/46630.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-18T06:46:28+08:00",
+      "locked": false
+    },
     {
       "id": "2f2f5bda170e5855",
       "title": "郫都区团委、区青联一行到基础与前沿研究院调研交流",
@@ -407,51 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-11T17:42:18+08:00",
-      "locked": false
-    },
-    {
-      "id": "3bb03658c622a87d",
-      "title": "饶云江教授团队研究成果第三次入选全球光学突破性进展",
-      "url": "https://news.uestc.edu.cn/info/1005/46372.htm",
-      "date": "2026-12-09",
-      "date_text": "2026-12-09",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1005/46372.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-09T12:05:56+08:00",
-      "locked": false
-    },
-    {
-      "id": "fa386c8b975394b2",
-      "title": "光电学院刘永教授团队韦晨课题组在Nature Photonics发表中红外脉冲激光器最新研究成果",
-      "url": "https://news.uestc.edu.cn/info/1005/46371.htm",
-      "date": "2026-12-09",
-      "date_text": "2026-12-09",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1005/46371.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-09T12:05:56+08:00",
-      "locked": false
-    },
-    {
-      "id": "272995b0e7c44fbb",
-      "title": "经管学院栗跃峰副教授在UTD24期刊Management Science发表研究成果",
-      "url": "https://news.uestc.edu.cn/info/1005/46373.htm",
-      "date": "2026-12-09",
-      "date_text": "2026-12-09",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1005/46373.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-09T12:05:56+08:00",
       "locked": false
     }
   ]
