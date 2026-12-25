@@ -2,8 +2,98 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-25T07:26:42+08:00",
+  "fetched_at": "2026-12-26T07:25:19+08:00",
   "items": [
+    {
+      "id": "cdcf90b2e4f29b35",
+      "title": "成电舞台 | 大型红色民族舞剧《乳娘》",
+      "url": "https://news.uestc.edu.cn/info/1016/46944.htm",
+      "date": "2026-12-25",
+      "date_text": "2026-12-25",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1016/46944.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-26T07:25:19+08:00",
+      "locked": false
+    },
+    {
+      "id": "1ee3565a7496033c",
+      "title": "电子科技大学与中国社会科学杂志社签署合作协议",
+      "url": "https://news.uestc.edu.cn/info/1006/46941.htm",
+      "date": "2026-12-25",
+      "date_text": "2026-12-25",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1006/46941.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-26T07:25:19+08:00",
+      "locked": false
+    },
+    {
+      "id": "57f18089aaf368a5",
+      "title": "物理学院赵陶教授与合作者在《Nature Materials》发表非厄米 MXene 超灵敏生物传感研究成果",
+      "url": "https://news.uestc.edu.cn/info/1005/46930.htm",
+      "date": "2026-12-25",
+      "date_text": "2026-12-25",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1005/46930.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-26T07:25:19+08:00",
+      "locked": false
+    },
+    {
+      "id": "43dad35f73635c79",
+      "title": "学校在四川省六大优势产业青年立功竞赛中再创佳绩",
+      "url": "https://news.uestc.edu.cn/info/1003/46938.htm",
+      "date": "2026-12-25",
+      "date_text": "2026-12-25",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/46938.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-26T07:25:19+08:00",
+      "locked": false
+    },
+    {
+      "id": "0132be5e7e77f171",
+      "title": "医学院在全国药学专业学位研究生教育发展大会斩获佳绩",
+      "url": "https://news.uestc.edu.cn/info/1003/46939.htm",
+      "date": "2026-12-25",
+      "date_text": "2026-12-25",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/46939.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-26T07:25:19+08:00",
+      "locked": false
+    },
+    {
+      "id": "27d7981cdd975f0b",
+      "title": "学校党委召开2026年度二级党组织书记抓基层党建工作述职评议考核会",
+      "url": "https://news.uestc.edu.cn/info/1003/46921.htm",
+      "date": "2026-12-25",
+      "date_text": "2026-12-25",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/46921.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-26T07:25:19+08:00",
+      "locked": false
+    },
     {
       "id": "25e6a5d51ea7ce54",
       "title": "关于开展电子科技大学2026年度新闻宣传工作先进单位、先进个人评选的通知",
@@ -362,96 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-22T09:21:17+08:00",
-      "locked": false
-    },
-    {
-      "id": "34624b51d6001b79",
-      "title": "2026年度“成电杰出学生” （研究生、留学生）答辩会举行",
-      "url": "https://news.uestc.edu.cn/info/1003/46763.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46763.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-22T09:21:17+08:00",
-      "locked": false
-    },
-    {
-      "id": "dd2b68c5fed04237",
-      "title": "有机电子与神经形态集成前沿论坛在自动化学院成功举办",
-      "url": "https://news.uestc.edu.cn/info/1005/46791.htm",
-      "date": "2026-12-19",
-      "date_text": "2026-12-19",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1005/46791.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-22T09:21:17+08:00",
-      "locked": false
-    },
-    {
-      "id": "191bb34b7bb14084",
-      "title": "AI赋能教育教学：WorkBuddy赋能高校教学科研能力提升",
-      "url": "https://news.uestc.edu.cn/info/1017/46735.htm",
-      "date": "2026-12-19",
-      "date_text": "2026-12-19",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1017/46735.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-20T06:04:07+08:00",
-      "locked": false
-    },
-    {
-      "id": "e09d1011013ec6be",
-      "title": "管理服务人员成长驿站：WorkBuddy赋能高校行政办公",
-      "url": "https://news.uestc.edu.cn/info/1017/46736.htm",
-      "date": "2026-12-19",
-      "date_text": "2026-12-19",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1017/46736.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-20T06:04:07+08:00",
-      "locked": false
-    },
-    {
-      "id": "729897d5841be29f",
-      "title": "2026年度成电杰出学生（研究生、留学生） 答辩结果公示",
-      "url": "https://news.uestc.edu.cn/info/1017/46733.htm",
-      "date": "2026-12-19",
-      "date_text": "2026-12-19",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1017/46733.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-20T06:04:07+08:00",
-      "locked": false
-    },
-    {
-      "id": "a7d1849453e75297",
-      "title": "2026年度“成电杰出学生”（本科生）答辩会举行",
-      "url": "https://news.uestc.edu.cn/info/1003/46725.htm",
-      "date": "2026-12-19",
-      "date_text": "2026-12-19",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46725.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-20T06:04:07+08:00",
       "locked": false
     }
   ]
