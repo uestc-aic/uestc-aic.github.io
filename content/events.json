@@ -106,30 +106,39 @@
       "category": "salon",
       "status": "upcoming",
       "featured": false,
-      "title": "第二期芯沙龙",
+      "title": "AI芯沙龙第 2 期预告：让 AI 从工具变成搭档——AI 启蒙与工作流搭建",
       "titleEn": "COMING UP NEXT",
       "vol": "VOL. 02",
-      "dateText": "待公布",
+      "dateText": "2026年12月30日（周三）",
       "time": "待公布",
-      "location": "待公布",
+      "location": "“一路同芯”一站式学生社区（学知苑7组团24栋1楼）",
       "organizer": "AI 芯动力（UESTC AIC）",
-      "speakers": [],
-      "summary": "主题由社区投票决定：个人网站搭建、Agent 工作流实战、IC 方向分享、竞赛经验与避坑。",
+      "speakers": [
+        {
+          "role": "主讲人",
+          "name": "杨果林",
+          "title": "硕士研究生在读",
+          "org": "电子科技大学"
+        }
+      ],
+      "summary": "12 月 30 日，杨果林将结合开源项目与数字 IC 设计实践，分享如何搭建可复用的个人 AI 工作流。",
       "topics": [
-        "个人网站从零到上线",
-        "Agent 工作流实战",
-        "IC 方向分享：你在做什么",
-        "竞赛经验与避坑"
+        "AI 基本概念与常见使用误区",
+        "任务拆解、上下文组织与结果校验",
+        "资料整理、代码辅助与文档撰写",
+        "数字 IC 设计与科学创新中的 AI 使用边界"
       ],
       "tags": [
         "预告",
-        "主题征集中"
+        "AI 启蒙",
+        "工作流搭建"
       ],
       "registerUrl": "",
       "body": "salon-02-preview.md",
       "locked": true,
       "source": null,
-      "links": []
+      "links": [],
+      "date": "2026-12-30"
     }
   ]
 }

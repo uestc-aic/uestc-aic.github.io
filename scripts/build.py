@@ -649,7 +649,7 @@ def next_event_card(ev: dict, depth: int) -> str:
       <h3>{esc(ev.get("title"))}</h3>
       <ul class="preview-topics">{topics}</ul>
       <p class="next-note">{esc(ev.get("summary", ""))}</p>
-      <a class="text-button" href="{detail}">看看候选主题{icon("arrow")}</a>
+      <a class="text-button" href="{detail}">查看活动详情{icon("arrow")}</a>
     </article>"""
 
 
@@ -979,6 +979,9 @@ def build_event_detail(site, ev, depth: int = 2) -> str:
     else:
         source_html = ""
 
+    update_note = f'<div class="callout">{icon("info")}<p><strong>内容会持续更新。</strong>时间、地点与嘉宾确认后同步到本页。</p></div>'
+    if ev.get("status") == "upcoming" and ev.get("date") and ev.get("time") == "待公布":
+        update_note = f'<div class="callout">{icon("info")}<p>具体时刻待公布。</p></div>'
     kicker = f'{cat["en"]} / {esc(ev.get("vol") or "EVENT")}'
     body = page_hero(kicker, esc(ev.get("title")), status_badge(ev),
                      counts=[(ev.get("vol") or cat["en"], cat["label"])]) + f"""
@@ -994,7 +997,7 @@ def build_event_detail(site, ev, depth: int = 2) -> str:
           <dt>主办</dt><dd>{esc(ev.get("organizer", "AI 芯动力（UESTC AIC）"))}</dd>
           <dt>分类</dt><dd>{esc(cat["label"])}</dd></dl>
         <div class="detail-actions">{register_html}{links}</div></div>
-      <div class="callout">{icon("info")}<p><strong>内容会持续更新。</strong>时间、地点与嘉宾确认后同步到本页。</p></div>
+      {update_note}
       <a class="text-button detail-back" href="{p}events/index.html">返回活动日历{icon("arrow-r")}</a>
     </aside>
   </div>
