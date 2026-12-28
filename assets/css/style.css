@@ -738,6 +738,14 @@ h2 { font-family: var(--sans); font-size: 34px; font-weight: 600; letter-spacing
 .page-hero-inner { padding-block: 48px 44px; }
 .page-hero-copy { max-width: 840px; }
 .page-hero .hero-description { max-width: 780px; }
+.page-hero:has(.status-upcoming) h1 {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(28px, 4vw, 46px);
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
 .hero-stat b { font-family: 'Space Grotesk', 'Microsoft YaHei UI', sans-serif; font-size: 34px; font-weight: 600; letter-spacing: -.04em; }
 .join-panel { background: #f0f3fc; border: 0; border-radius: 12px; padding: 44px; }
 .join-panel .section-label { color: var(--blue); }
