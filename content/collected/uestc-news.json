@@ -2,8 +2,98 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-26T07:25:19+08:00",
+  "fetched_at": "2026-12-29T10:21:48+08:00",
   "items": [
+    {
+      "id": "3f6ec84bf14effb9",
+      "title": "学校基层党组织开展2026年第三次集中大课交流研讨",
+      "url": "https://news.uestc.edu.cn/info/1003/47011.htm",
+      "date": "2026-12-29",
+      "date_text": "2026-12-29",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/47011.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "5c875617956f6108",
+      "title": "我校3项案例入选教育部来华留学研究生全英（外）文授课培养项目建设典型案例",
+      "url": "https://news.uestc.edu.cn/info/1003/47018.htm",
+      "date": "2026-12-29",
+      "date_text": "2026-12-29",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/47018.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "e4550cb6c6201f6a",
+      "title": "成电讲坛 | AI+非对称金融风险管理研究",
+      "url": "https://news.uestc.edu.cn/info/1015/46985.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1015/46985.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "718d9db412d9895a",
+      "title": "纪念李小文院士诞辰80周年征稿通知",
+      "url": "https://news.uestc.edu.cn/info/1016/46972.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1016/46972.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "49895843de298d76",
+      "title": "学校举办第二十八期“成电下午茶——校领导与教职工有约”活动",
+      "url": "https://news.uestc.edu.cn/info/1003/46970.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/46970.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "b1511ee2702924b0",
+      "title": "第十四届阳光体育健康活力大赛圆满落幕",
+      "url": "https://news.uestc.edu.cn/info/1053/46993.htm",
+      "date": "2026-12-27",
+      "date_text": "2026-12-27",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1053/46993.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
     {
       "id": "cdcf90b2e4f29b35",
       "title": "成电舞台 | 大型红色民族舞剧《乳娘》",
@@ -362,96 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-25T07:26:42+08:00",
-      "locked": false
-    },
-    {
-      "id": "dbd7e10b04809379",
-      "title": "2026年中国研究生媒体联席会召开 我校揽获6项荣誉",
-      "url": "https://news.uestc.edu.cn/info/1004/46815.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1004/46815.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-23T07:48:24+08:00",
-      "locked": false
-    },
-    {
-      "id": "ed23c70d8c15fbfc",
-      "title": "校史馆团体参观预约调整公告",
-      "url": "https://news.uestc.edu.cn/info/1017/46776.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1017/46776.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-22T09:21:17+08:00",
-      "locked": false
-    },
-    {
-      "id": "de3ece8b417869ad",
-      "title": "2026年度成电杰出学生（本科生）答辩结果公示",
-      "url": "https://news.uestc.edu.cn/info/1017/46726.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1017/46726.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-22T09:21:17+08:00",
-      "locked": false
-    },
-    {
-      "id": "665b978a04c3968d",
-      "title": "教育发展基金会召开第二届理事会第八次会议",
-      "url": "https://news.uestc.edu.cn/info/1003/46793.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46793.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-22T09:21:17+08:00",
-      "locked": false
-    },
-    {
-      "id": "cb3a053bbb0d680a",
-      "title": "第560期全国高校思想政治工作骨干示范培训班在我校举行",
-      "url": "https://news.uestc.edu.cn/info/1003/46762.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46762.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-22T09:21:17+08:00",
-      "locked": false
-    },
-    {
-      "id": "ce094ddec48196c9",
-      "title": "经管学院方佳明教授团队在国际高水平期刊Journal of Business Ethics 发表人工智能营销伦理研究成果",
-      "url": "https://news.uestc.edu.cn/info/1005/46777.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1005/46777.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-22T09:21:17+08:00",
       "locked": false
     }
   ]
