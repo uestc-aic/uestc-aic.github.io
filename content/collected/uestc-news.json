@@ -2,7 +2,7 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-29T10:21:48+08:00",
+  "fetched_at": "2026-12-30T08:32:35+08:00",
   "items": [
     {
       "id": "3f6ec84bf14effb9",
@@ -32,6 +32,21 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "e993975b1f59755f",
+      "title": "《电子科技学刊》（英文）入选2026年度四川省品牌期刊培育项目",
+      "url": "https://news.uestc.edu.cn/info/1005/47023.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1005/47023.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-30T08:32:35+08:00",
       "locked": false
     },
     {
@@ -437,21 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-23T07:48:24+08:00",
-      "locked": false
-    },
-    {
-      "id": "524d529ee2ab98ae",
-      "title": "基础院组织研究生赴两弹城开展红色研学、廉洁与保密安全教育",
-      "url": "https://news.uestc.edu.cn/info/1055/46886.htm",
-      "date": "2026-12-21",
-      "date_text": "2026-12-21",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1055/46886.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-25T07:26:42+08:00",
       "locked": false
     }
   ]
