@@ -637,15 +637,14 @@ def featured_event(ev: dict, depth: int) -> str:
     </article>"""
 
 
-def next_event_card(ev: dict, depth: int) -> str:
-    """首页「下一期」预告卡（复用既有 .next-event / .preview-topics）。"""
-    p = rel(depth)
-    detail, external, _ = event_destination(ev, depth)
-    more_attrs = ' target="_blank" rel="noopener noreferrer"' if external else ""
+def secondary_event_card(ev: dict, depth: int) -> str:
+    """首页优先展示下一期预告，没有预告时回顾上一期。"""
+    label = "往期回顾" if ev.get("status") == "past" else "下一期 · 预告"
+    detail, _, _ = event_destination(ev, depth)
     topics = "".join(f'<li><span>{i + 1:02d}</span>{esc(t)}</li>'
                      for i, t in enumerate((ev.get("topics") or [])[:4]))
     return f"""<article class="next-event" data-reveal>
-      <p class="section-label">下一期 · 预告</p>
+      <p class="section-label">{label}</p>
       <h3>{esc(ev.get("title"))}</h3>
       <ul class="preview-topics">{topics}</ul>
       <p class="next-note">{esc(ev.get("summary", ""))}</p>
@@ -790,6 +789,7 @@ def build_home(site, events, partners, projects, org, resources, collected) -> s
     featured = completed_salons[0] if completed_salons else (salons[0] if salons else None)
     next_salon = next((e for e in salons if e is not featured and
                        e.get("status") in ("upcoming", "ongoing", "tbd")), None)
+    secondary = next_salon or (completed_salons[1] if len(completed_salons) > 1 else None)
     latest = [e for e in items if e.get("category") in ("campus", "competition")][:5]
     res_items = resources.get("items", [])
     featured_res = [r for r in res_items if r.get("featured")][:2]
@@ -827,7 +827,7 @@ def build_home(site, events, partners, projects, org, resources, collected) -> s
 
     events_block = section_open("近期活动", "见面，让想法发生。",
                                 "芯沙龙 · 常规活动 · 学院资讯 · 竞赛信息 · 全部活动入口") + f"""
-    <div class="events-grid home-events-grid">{featured_event(featured, 0) if featured else ''}{next_event_card(next_salon, 0) if next_salon else ''}</div>
+    <div class="events-grid home-events-grid">{featured_event(featured, 0) if featured else ''}{secondary_event_card(secondary, 0) if secondary else ''}</div>
     <p class="project-footnote">{icon("info")}<span>完整列表（含自动同步的学院资讯与竞赛信息）在 <a class="inline-link" href="events/index.html">活动日历</a>。</span></p>
 """ + section_close()
 
@@ -947,7 +947,8 @@ def build_event_detail(site, ev, depth: int = 2) -> str:
         f'rel="noopener noreferrer">{esc(l.get("label", "打开链接"))}{icon("arrow")}</a>'
         for l in (ev.get("links") or []) if safe_url(l.get("url")))
 
-    register = safe_url(ev.get("registerUrl") or site.get("salonRegisterForm"))
+    past = ev.get("status") == "past"
+    register = "" if past else safe_url(ev.get("registerUrl") or site.get("salonRegisterForm"))
     register_html = (f'<a class="button" href="{register}" target="_blank" rel="noopener noreferrer">'
                      f'报名参加{icon("arrow")}</a>') if register else \
                     f'<a class="button" href="{p}join/index.html">关注后续通知{icon("arrow")}</a>'
@@ -980,7 +981,9 @@ def build_event_detail(site, ev, depth: int = 2) -> str:
         source_html = ""
 
     update_note = f'<div class="callout">{icon("info")}<p><strong>内容会持续更新。</strong>时间、地点与嘉宾确认后同步到本页。</p></div>'
-    if ev.get("status") == "upcoming" and ev.get("date") and ev.get("time") == "待公布":
+    if past:
+        update_note = ""
+    elif ev.get("status") == "upcoming" and ev.get("date") and ev.get("time") == "待公布":
         update_note = f'<div class="callout">{icon("info")}<p>具体时刻待公布。</p></div>'
     kicker = f'{cat["en"]} / {esc(ev.get("vol") or "EVENT")}'
     body = page_hero(kicker, esc(ev.get("title")), status_badge(ev),

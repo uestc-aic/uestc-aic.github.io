@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-15",
+  "updated": "2026-12-30",
   "_schema": {
     "id": "唯一标识，也是详情页 slug（如 salon-01 → events/salon-01/index.html）",
     "category": "salon 芯沙龙 | regular 常规活动 | campus 学院资讯 | competition 竞赛信息",
@@ -12,7 +12,7 @@
       "id": "salon-01",
       "category": "salon",
       "status": "past",
-      "featured": true,
+      "featured": false,
       "title": "第一期芯沙龙 · 圆满举行",
       "titleEn": "THE FIRST CONNECTION",
       "vol": "VOL. 01",
@@ -104,41 +104,64 @@
     {
       "id": "salon-02",
       "category": "salon",
-      "status": "upcoming",
-      "featured": false,
-      "title": "AI芯沙龙第 2 期预告：让 AI 从工具变成搭档——AI 启蒙与工作流搭建",
-      "titleEn": "COMING UP NEXT",
+      "status": "past",
+      "featured": true,
+      "title": "AI芯沙龙第二期活动圆满举行",
+      "titleEn": "AGENTIC CODING",
       "vol": "VOL. 02",
-      "dateText": "2026年12月30日（周三）",
-      "time": "待公布",
-      "location": "“一路同芯”一站式学生社区（学知苑7组团24栋1楼）",
-      "organizer": "AI 芯动力（UESTC AIC）",
+      "dateText": "2026年12月30日",
+      "location": "“一路同芯”一站式学生社区",
+      "organizer": "集成电路科学与工程学院",
       "speakers": [
         {
-          "role": "主讲人",
+          "role": "主讲",
           "name": "杨果林",
-          "title": "硕士研究生在读",
-          "org": "电子科技大学"
+          "title": "硕士研究生",
+          "org": "集成电路科学与工程学院"
         }
       ],
-      "summary": "12 月 30 日，杨果林将结合开源项目与数字 IC 设计实践，分享如何搭建可复用的个人 AI 工作流。",
+      "summary": "杨果林分享《Agentic Coding：高级工作流》，与25名学生交流如何搭建个人 AI 工作流、分配多 Agent 任务，以及 AI 在集成电路设计中的适用边界。",
       "topics": [
-        "AI 基本概念与常见使用误区",
-        "任务拆解、上下文组织与结果校验",
-        "资料整理、代码辅助与文档撰写",
-        "数字 IC 设计与科学创新中的 AI 使用边界"
+        "从“许愿式提问”到可复用的工作流",
+        "上下文管理与自动化校验",
+        "多 Agent 协作与交叉审核",
+        "AI 在集成电路领域的适用边界"
       ],
       "tags": [
-        "预告",
         "AI 启蒙",
-        "工作流搭建"
+        "工作流搭建",
+        "多 Agent 协作"
       ],
       "registerUrl": "",
-      "body": "salon-02-preview.md",
+      "body": "salon-02.md",
       "locked": true,
       "source": null,
       "links": [],
-      "date": "2026-12-30"
+      "date": "2026-12-30",
+      "subtitle": "让 AI 从工具变成搭档——AI 启蒙与工作流搭建",
+      "photos": [
+        {
+          "src": "salon-02/image1.jpg",
+          "caption": "第二期“AI芯沙龙”活动现场",
+          "alt": "同学们在“一路同芯”一站式学生社区围坐交流，屏幕上显示《Agentic Coding：高级工作流》"
+        },
+        {
+          "src": "salon-02/image2.jpg",
+          "caption": "杨果林分享如何为模型搭建完整的运行环境",
+          "alt": "杨果林在电脑前讲解工作流，屏幕展示运行环境示意图"
+        },
+        {
+          "src": "salon-02/image3.jpg",
+          "caption": "自由交流环节，同学们讨论多 Agent 协作与模型分工",
+          "alt": "杨果林与同学们围坐在会议桌旁交流"
+        },
+        {
+          "src": "salon-02/image4.jpg",
+          "caption": "活动结束后，与会师生合影留念",
+          "alt": "第二期 AI 芯沙龙与会师生在活动现场合影"
+        }
+      ],
+      "photoCredit": "摄影：顾晨霖"
     }
   ]
 }
