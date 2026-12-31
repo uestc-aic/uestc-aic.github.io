@@ -2,8 +2,98 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2026-12-30T08:32:35+08:00",
+  "fetched_at": "2026-12-31T08:26:52+08:00",
   "items": [
+    {
+      "id": "ed98cc9f011b41cf",
+      "title": "电子科技大学辅导员理论宣讲团：近十年深耕一线，让党的创新理论走进青年心田",
+      "url": "https://news.uestc.edu.cn/info/1055/47027.htm",
+      "date": "2026-12-30",
+      "date_text": "2026-12-30",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1055/47027.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "c9aa46a80780ad64",
+      "title": "成电学子在第五届中国研究生网络安全创新大赛中获佳绩",
+      "url": "https://news.uestc.edu.cn/info/1003/47064.htm",
+      "date": "2026-12-30",
+      "date_text": "2026-12-30",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/47064.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "f66e673db7f87e6c",
+      "title": "学校完成2026年新进教职工入职培训暨第十七期教师思政及师德师风培训",
+      "url": "https://news.uestc.edu.cn/info/1055/47058.htm",
+      "date": "2026-12-30",
+      "date_text": "2026-12-30",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1055/47058.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "8eb6a85d43c39bd4",
+      "title": "“珠峰班”学子连续在计算机科学顶刊发表高水平论文",
+      "url": "https://news.uestc.edu.cn/info/1005/47024.htm",
+      "date": "2026-12-30",
+      "date_text": "2026-12-30",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1005/47024.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "0f042bbd4724d568",
+      "title": "专家学者共商成电材料学科“十五五”高质量发展",
+      "url": "https://news.uestc.edu.cn/info/1003/47031.htm",
+      "date": "2026-12-30",
+      "date_text": "2026-12-30",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/47031.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "a768619195a35a5a",
+      "title": "校长胡俊会见新加坡驻成都总领事吴美发一行",
+      "url": "https://news.uestc.edu.cn/info/1006/47044.htm",
+      "date": "2026-12-30",
+      "date_text": "2026-12-30",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1006/47044.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
     {
       "id": "3f6ec84bf14effb9",
       "title": "学校基层党组织开展2026年第三次集中大课交流研讨",
@@ -32,6 +122,111 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-29T10:21:48+08:00",
+      "locked": false
+    },
+    {
+      "id": "41dc5f122e8b2d24",
+      "title": "中国电子科技集团公司第二十九所二部党委与电子学院党委开展联学交流活动",
+      "url": "https://news.uestc.edu.cn/info/1047/47051.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1047/47051.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "b41a1b9f6eb0e45f",
+      "title": "继教学院第三党支部与建行研修中心西南研修院党支部联合开展党建共建活动",
+      "url": "https://news.uestc.edu.cn/info/1047/47052.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1047/47052.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "6122749b338d0be5",
+      "title": "经管学院举行2026年教职工荣休及入职仪式",
+      "url": "https://news.uestc.edu.cn/info/1055/47055.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1055/47055.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "b8dda4c8fd17f0a6",
+      "title": "机电学院机器人工程本科生党支部开展第三次党员集中大课会后学习研讨",
+      "url": "https://news.uestc.edu.cn/info/1047/47053.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1047/47053.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "817b22b87105d314",
+      "title": "医学院开展《成电廉洁故事》微纪录片集中学习",
+      "url": "https://news.uestc.edu.cn/info/1055/47056.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1055/47056.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "d8ebe519a4ac8ee6",
+      "title": "成都金融联盟、中信建投四川分公司一行来访经管学院",
+      "url": "https://news.uestc.edu.cn/info/1006/47046.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1006/47046.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
+      "locked": false
+    },
+    {
+      "id": "7a19fc829bb44b41",
+      "title": "外国语学院签署语言科学交叉学科建设与人才培养跨校协同战略合作",
+      "url": "https://news.uestc.edu.cn/info/1006/47047.htm",
+      "date": "2026-12-28",
+      "date_text": "2026-12-28",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1006/47047.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2026-12-31T08:26:52+08:00",
       "locked": false
     },
     {
@@ -257,201 +452,6 @@
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-25T07:26:42+08:00",
-      "locked": false
-    },
-    {
-      "id": "7f5d7e5ad0fd8de8",
-      "title": "师生同台 精彩“研途” ——学校举办第十八届研究生青春风采大赛",
-      "url": "https://news.uestc.edu.cn/info/1003/46893.htm",
-      "date": "2026-12-24",
-      "date_text": "2026-12-24",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46893.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-25T07:26:42+08:00",
-      "locked": false
-    },
-    {
-      "id": "682c589e9173a493",
-      "title": "胡俊调研“十五五”规划推进情况",
-      "url": "https://news.uestc.edu.cn/info/1003/46878.htm",
-      "date": "2026-12-23",
-      "date_text": "2026-12-23",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46878.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-24T07:42:52+08:00",
-      "locked": false
-    },
-    {
-      "id": "6cca865daccbba05",
-      "title": "【研究生精品课程】“城市发展与管理”：绘就中国城市治理“认知地图”",
-      "url": "https://news.uestc.edu.cn/info/1092/46857.htm",
-      "date": "2026-12-23",
-      "date_text": "2026-12-23",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1092/46857.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-24T07:42:52+08:00",
-      "locked": false
-    },
-    {
-      "id": "4060a08569700630",
-      "title": "“人类文明经典赏析”课程建设十周年总结研讨暨通识教育发展论坛举行",
-      "url": "https://news.uestc.edu.cn/info/1003/46854.htm",
-      "date": "2026-12-23",
-      "date_text": "2026-12-23",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46854.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-24T07:42:52+08:00",
-      "locked": false
-    },
-    {
-      "id": "c802a08aa2af5000",
-      "title": "学校举行2026年党员基本培训第三次集中大课",
-      "url": "https://news.uestc.edu.cn/info/1003/46839.htm",
-      "date": "2026-12-23",
-      "date_text": "2026-12-23",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46839.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-24T07:42:52+08:00",
-      "locked": false
-    },
-    {
-      "id": "41e30149e6199f3f",
-      "title": "电子科技大学通过临床医学专业认证",
-      "url": "https://news.uestc.edu.cn/info/1003/46852.htm",
-      "date": "2026-12-23",
-      "date_text": "2026-12-23",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46852.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-24T07:42:52+08:00",
-      "locked": false
-    },
-    {
-      "id": "40477ddaf2e098e7",
-      "title": "学校举行第四届大学生职业规划大赛校赛决赛",
-      "url": "https://news.uestc.edu.cn/info/1004/46890.htm",
-      "date": "2026-12-22",
-      "date_text": "2026-12-22",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1004/46890.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-25T07:26:42+08:00",
-      "locked": false
-    },
-    {
-      "id": "97861627995b6811",
-      "title": "成电学子连续九届获得王大珩奖学金",
-      "url": "https://news.uestc.edu.cn/info/1004/46882.htm",
-      "date": "2026-12-22",
-      "date_text": "2026-12-22",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1004/46882.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-25T07:26:42+08:00",
-      "locked": false
-    },
-    {
-      "id": "ad1327208f34b390",
-      "title": "广西大学工商管理学院院长朱帮助一行来访经管学院",
-      "url": "https://news.uestc.edu.cn/info/1006/46887.htm",
-      "date": "2026-12-22",
-      "date_text": "2026-12-22",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1006/46887.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-25T07:26:42+08:00",
-      "locked": false
-    },
-    {
-      "id": "23c7e99ed90157f8",
-      "title": "我校入选四川省立德树人机制综合改革试点培育高校",
-      "url": "https://news.uestc.edu.cn/info/1003/46829.htm",
-      "date": "2026-12-22",
-      "date_text": "2026-12-22",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46829.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-23T07:48:24+08:00",
-      "locked": false
-    },
-    {
-      "id": "881cbc431bf49af0",
-      "title": "“蓉创基金沙龙”电子科技大学专场活动举行",
-      "url": "https://news.uestc.edu.cn/info/1003/46821.htm",
-      "date": "2026-12-22",
-      "date_text": "2026-12-22",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46821.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-23T07:48:24+08:00",
-      "locked": false
-    },
-    {
-      "id": "c3be0c2c2c2da608",
-      "title": "学校举行博士后联谊会常务理事会换届仪式暨博士后政策宣贯活动",
-      "url": "https://news.uestc.edu.cn/info/1003/46822.htm",
-      "date": "2026-12-22",
-      "date_text": "2026-12-22",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46822.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-23T07:48:24+08:00",
-      "locked": false
-    },
-    {
-      "id": "c0822e7da61e61d8",
-      "title": "曹萍到计算机（网安）学院调研",
-      "url": "https://news.uestc.edu.cn/info/1003/46820.htm",
-      "date": "2026-12-22",
-      "date_text": "2026-12-22",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1003/46820.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-23T07:48:24+08:00",
       "locked": false
     }
   ]
