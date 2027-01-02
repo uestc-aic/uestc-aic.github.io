@@ -2,8 +2,23 @@
   "source_id": "uestc-news",
   "source_name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
   "source_url": "https://news.uestc.edu.cn/",
-  "fetched_at": "2027-01-01T08:26:01+08:00",
+  "fetched_at": "2027-01-02T08:40:06+08:00",
   "items": [
+    {
+      "id": "b87b3a9dc63db8f8",
+      "title": "电子科技大学2027年新年贺词",
+      "url": "https://news.uestc.edu.cn/info/1003/47166.htm",
+      "date": "2026-12-31",
+      "date_text": "2026-12-31",
+      "category": "campus",
+      "source": {
+        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
+        "url": "https://news.uestc.edu.cn/info/1003/47166.htm",
+        "source_id": "uestc-news"
+      },
+      "collected_at": "2027-01-02T08:40:06+08:00",
+      "locked": false
+    },
     {
       "id": "2680c987a85ec193",
       "title": "学者论坛：基于“化学剪刀”策略的层状碳氮化物材料结构编辑与性能调控",
@@ -434,21 +449,6 @@
       "source": {
         "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
         "url": "https://news.uestc.edu.cn/info/1015/46985.htm",
-        "source_id": "uestc-news"
-      },
-      "collected_at": "2026-12-29T10:21:48+08:00",
-      "locked": false
-    },
-    {
-      "id": "718d9db412d9895a",
-      "title": "纪念李小文院士诞辰80周年征稿通知",
-      "url": "https://news.uestc.edu.cn/info/1016/46972.htm",
-      "date": "2026-12-28",
-      "date_text": "2026-12-28",
-      "category": "campus",
-      "source": {
-        "name": "成电新闻网 · 首页（综合/学术/竞赛要闻）",
-        "url": "https://news.uestc.edu.cn/info/1016/46972.htm",
         "source_id": "uestc-news"
       },
       "collected_at": "2026-12-29T10:21:48+08:00",
